@@ -16,7 +16,7 @@ from sklearn.metrics import accuracy_score, confusion_matrix, classification_rep
 pd.set_option('future.no_silent_downcasting', True)
 
 # Load the dataset
-df = pd.read_csv(r"C:/Users/vamshi krishna/Downloads/googleplaystore.csv/googleplaystore.csv")
+df = pd.read_csv(r"C:/Users/vardhan guthula/Downloads/googleplaystore.csv/googleplaystore.csv")
 
 print("="*80)
 print("EXPLORATORY DATA ANALYSIS (EDA)")
